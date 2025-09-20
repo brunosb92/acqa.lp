@@ -243,7 +243,6 @@ function Filtros() {
 
 /**
  * Componente Principal: Home
- * Responsabilidade: Estruturar a aplicação e prover o contexto global.
  */
 export default function Home() {
   return (
