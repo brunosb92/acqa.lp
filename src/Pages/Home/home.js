@@ -9,7 +9,7 @@ const initialState = {
   filter: 'all', // 'all', 'completed', 'pending'
 };
 
-// 2. DEFINIÇÃO DO REDUCER
+// 2. DEFINIÇÃO DO REDUCERS
 function taskReducer(state, action) {
   switch (action.type) {
     case 'ADD_TASK':
